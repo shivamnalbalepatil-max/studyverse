@@ -1,0 +1,22 @@
+# Secrets & Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+venv/
+.venv/
+
+# Runtime Data & Uploads
+studyverse.db
+uploads/
+studyverse_github_ready/
+studyverse_github.zip
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
